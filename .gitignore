@@ -1,1 +1,42 @@
 Predicting Loan Risk/
+Predicting Heart Disease/
+Predicting Irrigation Need/
+Predicting student test score/
+Santa 2025 - Christmas Tree Packing Challenge/
+
+# macOS / notebook runtime noise
+.DS_Store
+**/.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.log
+
+# Secrets and local assistant settings
+**/api key/
+**/kaggle.json
+**/.env
+**/.claude/
+
+# Large generated Kaggle outputs
+**/oof*.csv
+**/oof_*.csv
+**/submission*.csv
+**/sample_submission.csv
+**/test.csv
+**/train.csv
+
+# Local scratch/experiment folders for the churn competition
+playground-series-s6e3    Predict Customer Churn/3-diverse-models/
+playground-series-s6e3    Predict Customer Churn/5model train save off and ensemble with 4 methods/
+playground-series-s6e3    Predict Customer Churn/Baseline2/
+playground-series-s6e3    Predict Customer Churn/Baseline3/
+playground-series-s6e3    Predict Customer Churn/Hamza XGboost 25 seed cv0.919023 and lb0.19694/
+playground-series-s6e3    Predict Customer Churn/auc-0-91925-xgboost-bi-tri-target-encodingBaseline4 copy/
+playground-series-s6e3    Predict Customer Churn/customer-churn-ridge-ensemble-hill-climbing /
+playground-series-s6e3    Predict Customer Churn/ensemble_inputs/
+playground-series-s6e3    Predict Customer Churn/hamza code folder/
+playground-series-s6e3    Predict Customer Churn/key to improve/
+playground-series-s6e3    Predict Customer Churn/public notebooks/
+playground-series-s6e3    Predict Customer Churn/single-xgb-cudf-pseudo-labels-cv-0-9174485/
+playground-series-s6e3    Predict Customer Churn/PUSH_PROMPT_FOR_AI.md
+playground-series-s6e3    Predict Customer Churn/run_ensemble.py
